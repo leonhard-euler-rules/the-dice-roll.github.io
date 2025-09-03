@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pixel Dice Roller</title>
+  <meta name="description" content="A tiny pixel-styled dice roller for Notion embeds or standalone use." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <meta property="og:title" content="Pixel Dice Roller" />
+  <meta property="og:description" content="Roll any die (d6, d20, custom) with a cozy pixel vibe." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="og.png" />
+  <meta name="theme-color" content="#4f7cff" />
+</head>
+<body>
+  <main class="card">
+    <h1>🎲 Pixel Dice Roller</h1>
+    <p class="sub">Roll a die of any size (default: d20)</p>
+
+    <div class="row">
+      <label for="sides" class="label">Sides</label>
+      <input id="sides" type="number" min="2" max="999" value="20" aria-label="Number of sides" />
+      <button id="roll" aria-label="Roll the dice">Roll</button>
+    </div>
+
+    <div class="result" id="result" aria-live="polite" role="status">–</div>
+
+    <div class="row row-quick">
+      <button class="ghost" data-sides="6">d6</button>
+      <button class="ghost" data-sides="10">d10</button>
+      <button class="ghost" data-sides="12">d12</button>
+      <button class="ghost" data-sides="20">d20</button>
+      <button class="ghost" data-sides="100">d100</button>
+    </div>
+
+    <details class="about">
+      <summary>About</summary>
+      <p>Click a preset or enter any number of sides (2–999) and press <b>Roll</b>. Perfect for Notion embeds.</p>
+      <p><a href="https://github.com/" target="_blank" rel="noopener">Source</a> • MIT License</p>
+    </details>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
